@@ -59,6 +59,11 @@
     -fx-border-width: 0 1 0 0;
 }
 
+.separator-V-baseColor .line {
+    -fx-border-color: -color-base;
+    -fx-border-width: 0 1 0 0;
+}
+
 .separator-H-Red .line {
     -fx-border-color: -color-primary;
     -fx-border-width: 0 0 1 0;
@@ -76,10 +81,22 @@
     -fx-alignment: center_left;
 }
 
+.B-Red SVGPath {
+    -fx-fill: transparent;
+    -fx-stroke: -color-primary;
+    -fx-stroke-width: 4;
+    -fx-stroke-line-cap: round;
+    -fx-stroke-line-join: round;
+}
+
 .B-Red:hover {
     -fx-background-radius: 8;
     -fx-text-fill: -color-base;
     -fx-background-color: -color-primary;
+}
+
+.B-Red:hover SVGPath {
+    -fx-stroke: -color-base;
 }
 
 /* I M A G E S */

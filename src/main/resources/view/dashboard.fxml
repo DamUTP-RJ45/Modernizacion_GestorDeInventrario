@@ -10,6 +10,7 @@
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.StackPane?>
 <?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.SVGPath?>
 <?import javafx.scene.text.Font?>
 
 <BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="900.0" stylesheets="@/css/app.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
@@ -41,6 +42,7 @@
                                     <Font size="20.0" />
                                  </font>
                               </Label>
+                              <Separator styleClass="separator-H-Red" />
                               <Label alignment="CENTER" maxWidth="1.7976931348623157E308" styleClass="title" text="SUCURSAL" textAlignment="CENTER" wrapText="true" VBox.vgrow="ALWAYS" />
                            </children>
                         </VBox>
@@ -53,11 +55,7 @@
                               <Insets bottom="5.0" top="5.0" />
                            </HBox.margin>
                            <graphic>
-                              <ImageView fitHeight="30.0" fitWidth="30.0" pickOnBounds="true" preserveRatio="true">
-                                 <image>
-                                    <Image url="@../images/icons/entry/entry_icon_RED.png" />
-                                 </image>
-                              </ImageView>
+                              <SVGPath content="M26 6H9a3 3 0 0 0-3 3v22a3 3 0 0 0 3 3h30a3 3 0 0 0 3-3v-6m-18 9v8m-10 0h20m-2-29l5 5l5-5m-5-7v12" scaleX="0.7" scaleY="0.7" />
                            </graphic>
                         </Button>
                      </children>
@@ -69,11 +67,7 @@
                               <Insets bottom="5.0" top="5.0" />
                            </HBox.margin>
                            <graphic>
-                              <ImageView fitHeight="30.0" fitWidth="30.0" pickOnBounds="true" preserveRatio="true">
-                                 <image>
-                                    <Image url="@../images/icons/output/output_icon_RED.png" />
-                                 </image>
-                              </ImageView>
+                              <SVGPath content="M26 6H9a3 3 0 0 0-3 3v22a3 3 0 0 0 3 3h30a3 3 0 0 0 3-3v-8M24 34v8M34 7l8 8m0-8l-8 8M14 42h20" scaleX="0.7" scaleY="0.7" />
                            </graphic>
                         </Button>
                      </children>
@@ -85,16 +79,12 @@
                               <Insets bottom="5.0" top="5.0" />
                            </HBox.margin>
                            <graphic>
-                              <ImageView fitHeight="30.0" fitWidth="30.0" pickOnBounds="true" preserveRatio="true">
-                                 <image>
-                                    <Image url="@../images/icons/history/his_icon_RED.png" />
-                                 </image>
-                              </ImageView>
+                              <SVGPath content="M23 32H8a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2h32a2 2 0 0 1 2 2v13M14 40h8m-4-8v8m12-4a6 6 0 1 0 12 0a6 6 0 1 0-12 0m10.4 4.4L44 44" scaleX="0.7" scaleY="0.7" />
                            </graphic>
                         </Button>
                      </children>
                   </HBox>
-                  <Separator maxWidth="1.7976931348623157E308" orientation="VERTICAL" VBox.vgrow="ALWAYS" />
+                  <Separator maxWidth="1.7976931348623157E308" orientation="VERTICAL" styleClass="separator-V-baseColor" VBox.vgrow="ALWAYS" />
                   <Separator prefWidth="200.0" styleClass="separator-H-Red" />
                   <HBox>
                      <children>
@@ -103,11 +93,7 @@
                               <Insets bottom="5.0" top="5.0" />
                            </HBox.margin>
                            <graphic>
-                              <ImageView fitHeight="30.0" fitWidth="30.0" pickOnBounds="true" preserveRatio="true">
-                                 <image>
-                                    <Image url="@../images/icons/config/config_icon_RED.png" />
-                                 </image>
-                              </ImageView>
+                              <SVGPath content="M24 32H8a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2h32a2 2 0 0 1 2 2v14M14 40h10m-6-8v8m16.002-2a4 4 0 1 0 8 0a4 4 0 1 0-8 0m4-7V34m0 8v3m6.062-10.5l-2.598 1.5m-6.926 4l-2.6 1.5m0-7l2.6 1.5m6.926 4l2.6 1.5" scaleX="0.7" scaleY="0.7" />
                            </graphic>
                         </Button>
                      </children>
