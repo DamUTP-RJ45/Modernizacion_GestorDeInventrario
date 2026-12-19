@@ -25,7 +25,7 @@
 }
 
 .stack-Layout{
-    -fx-background-color: -color-secondary;
+    -fx-background-color: -color-base;
 }
 /* Style HBox's */
 

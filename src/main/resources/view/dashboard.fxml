@@ -88,12 +88,27 @@
                   <Separator prefWidth="200.0" styleClass="separator-H-Red" />
                   <HBox>
                      <children>
-                        <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="50.0" styleClass="B-Red" text="CONFIGURACION" HBox.hgrow="ALWAYS">
+                        <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="50.0" styleClass="B-Red" text="CONFIGURACIÓN" HBox.hgrow="ALWAYS">
                            <HBox.margin>
                               <Insets bottom="5.0" top="5.0" />
                            </HBox.margin>
                            <graphic>
                               <SVGPath content="M24 32H8a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2h32a2 2 0 0 1 2 2v14M14 40h10m-6-8v8m16.002-2a4 4 0 1 0 8 0a4 4 0 1 0-8 0m4-7V34m0 8v3m6.062-10.5l-2.598 1.5m-6.926 4l-2.6 1.5m0-7l2.6 1.5m6.926 4l2.6 1.5" scaleX="0.7" scaleY="0.7" />
+                           </graphic>
+                        </Button>
+                     </children>
+                  </HBox>
+                  <HBox>
+                     <children>
+                        <Button alignment="CENTER" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="50.0" styleClass="B-Red" text="CERRAR SESIÓN" HBox.hgrow="ALWAYS">
+                           <HBox.margin>
+                              <Insets bottom="5.0" top="5.0" />
+                           </HBox.margin>
+                           <font>
+                              <Font name="System Bold" size="12.0" />
+                           </font>
+                           <graphic>
+                              <SVGPath content="M23.992 6H6v36h18m9-9l9-9l-9-9m-17 8.992h26" scaleX="0.7" scaleY="0.7" />
                            </graphic>
                         </Button>
                      </children>
