@@ -1,0 +1,35 @@
+.title{
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.subtitle{
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.boldPlainText{
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.plainText{
+    -fx-font-size: 18px;
+    -fx-font-weight: normal;
+}
+
+.color-base {
+    -fx-text-fill: -color-base;       /* #FFFFFF */
+}
+
+.color-primary {
+    -fx-text-fill: -color-primary;    /* #EA2F40 */
+}
+
+.color-secondary {
+    -fx-text-fill: -color-secondary;  /* #FFDBBB */
+}
+
+.color-text {
+    -fx-text-fill: -color-text;       /* #000000 */
+}
